@@ -28,8 +28,8 @@ To compare air quality parameters in Delhi across different stations and analyze
 ## Program
 
 ```
-Name : Akshaya N
-Register number : 212223050003
+Name : Sri jayakrishna E
+Register number : 212225240158
 ```
 
 ```python
